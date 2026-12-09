@@ -3,15 +3,12 @@
 Personal portfolio built with HTML, CSS, and vanilla JavaScript. The website and
 downloadable CV are in [`rishi-portfolio/`](./rishi-portfolio/).
 
-## GitHub Pages
+## Live site
 
-The workflow in [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml)
-publishes `rishi-portfolio/index.html` and `rishi-portfolio/CV.pdf` when changes
-are pushed to `main`.
-
-In the repository, open **Settings → Pages** and select **GitHub Actions** as
-the build and deployment source. The published URL appears there after the
-workflow completes.
+The portfolio is deployed on [Vercel](https://portfolio-pgzq.vercel.app/).
+Vercel is connected to this GitHub repository with `rishi-portfolio/` as its
+root directory, so pushes to `main` trigger a production deployment.
 
 To update the site, edit the files in [`rishi-portfolio/`](./rishi-portfolio/)
-and push the changes to `main`.
+and push the changes to `main`. For local run and customization instructions,
+see [`rishi-portfolio/README.md`](./rishi-portfolio/README.md).

@@ -20,5 +20,7 @@ Open [http://localhost:8000](http://localhost:8000).
 - To add live project demos, find `const LIVE=` in `index.html` and set the
   corresponding project URLs. Leave a value empty to show only its GitHub link.
 
-The GitHub Pages workflow is at [../.github/workflows/deploy.yml](../.github/workflows/deploy.yml).
-For repository deployment instructions, see [../README.md](../README.md).
+The live site is [deployed on Vercel](https://portfolio-pgzq.vercel.app/). Push
+changes to `main` to trigger a new production deployment. The Vercel project
+uses this folder as its root directory. For repository details, see
+[../README.md](../README.md).
